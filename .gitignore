@@ -1,0 +1,11 @@
+@"
+.venv/
+dist/
+build/
+release/
+*.spec
+__pycache__/
+.log/
+*.key
+*.solenia
+"@ | Set-Content -Encoding utf8 .gitignore
