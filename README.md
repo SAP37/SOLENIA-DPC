@@ -124,8 +124,8 @@ Python · CustomTkinter · cryptography (AES-GCM, ChaCha20-Poly1305, PBKDF2) · 
 
 ## 📄 Licence
 
-À définir (par exemple MIT). Ajoutez un fichier `LICENSE` à la racine du dépôt.
+À définir MIT.
 
-## 👤 Auteur
+## 👤 Auteur : SAP
 
 Projet SOLENIA – DataProtection.
